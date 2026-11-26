@@ -1,0 +1,6 @@
+{
+  "name": "VyaparKhata",
+  "description": "100% Offline Indian Accounting, GST Billing, Inventory & Business Management Suite",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

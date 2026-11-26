@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VyaparKhata</string>
+    <string name="app_tagline">Offline Accounting &amp; GST Suite</string>
+    <string name="status_saved">Saved Offline</string>
+    <string name="status_saving">Saving…</string>
+    <string name="gst_disclaimer">GST reports are calculated from your local vouchers for verification. This app does not file returns directly with the GST portal.</string>
+    <string name="storage_disclaimer">All accounting records are stored locally in this device\'s private SQLite database. Uninstalling the app or clearing app storage will erase local data unless you export a JSON backup first.</string>
+</resources>
